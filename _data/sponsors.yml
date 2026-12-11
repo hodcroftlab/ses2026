@@ -4,6 +4,9 @@
 tiers:
   - name: "Platinum"
     sponsors:
+      - name: "Swiss National Science Foundation"
+        logo: "/assets/img/sponsors/snf.svg"
+        url: "https://www.snf.ch/en"
       - name: "ESCV"
         logo: "/assets/img/sponsors/escv.svg"
         url: "https://escv.eu/"
